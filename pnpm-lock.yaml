@@ -19,8 +19,8 @@ importers:
         specifier: ^0.4.0
         version: 0.4.0
       '@rocicorp/zero':
-        specifier: 1.12.0
-        version: 1.12.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
+        specifier: 1.13.0
+        version: 1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
       '@types/node':
         specifier: ^25.5.0
         version: 25.5.0
@@ -1530,8 +1530,8 @@ packages:
   '@protobufjs/utf8@1.1.0':
     resolution: {integrity: sha512-Vvn3zZrhQZkkBE8LSuW3em98c0FwgO4nxzv6OdSxPKJIEKY2bGbHn+mhGIPerzI4twdxaP8/0+06HBpwf345Lw==}
 
-  '@rocicorp/lock@2.0.1':
-    resolution: {integrity: sha512-dKWMCEPZWrgzeeBsSlihM0bVzc6Oe/wfPIxbl9ZCULDU/o7g9i2Sh9qRWLagDXSZcHBuVV9YLMbjQ1okrp+tYg==}
+  '@rocicorp/lock@2.0.2':
+    resolution: {integrity: sha512-pUwaB5m7Qh3/jrhMSk+HiC7p/uAxku3Gu5NgYNkI5wBhCeJU6VI5rq0xHKIyrPsUhbONEmXuSF45trxy2r9dWg==}
     engines: {node: '>=22.0.0'}
 
   '@rocicorp/logger@6.1.0':
@@ -1540,13 +1540,13 @@ packages:
   '@rocicorp/prettier-config@0.4.0':
     resolution: {integrity: sha512-4/x0hpZVZmxzRNlK/gY8NdkyvSXeAT87n41X3honNLe1R+rSHXBEXP6IYMIWWVL2OF4+NxYsd7K6KLd0BpAdbw==}
 
-  '@rocicorp/zero-sqlite3@1.1.7':
-    resolution: {integrity: sha512-aLcgrhws7mlr7pbe7pD/QDie5u4dzOrrkzYZMLdd338nKrE6vqbvIY2hBPyOJ81BAY/aJzZXYpDMxNTMlPl86A==}
-    engines: {bun: '>=1.1.0', node: 22.x || 24.x}
+  '@rocicorp/zero-sqlite3@1.2.0':
+    resolution: {integrity: sha512-Drwcuc+hLJrKL7tBoAGTLsbB8cQ/oVs/JM3T4uhblFZPJQeV/nTl715AKzIMNfDMT8XzCldJb92+M9gitCww7g==}
+    engines: {node: 22.x || 24.x}
     hasBin: true
 
-  '@rocicorp/zero@1.12.0':
-    resolution: {integrity: sha512-ws7yDY2ZUEnin4ai8t5SH3+u+Rai1jPYi82JgTm7lRI/sF7v7Euaj3sbr5aPnpo6DvL4arh1RBoM/WI9bmJ9mA==}
+  '@rocicorp/zero@1.13.0':
+    resolution: {integrity: sha512-J7B9ej24CUL6lkWsUKg1jLv5SNsf6JGDujzi2QYNM55jnkZ22ztdYcyaWeqzbMvm7Tf2/ml+NC7BEmJw4G/JKg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1912,11 +1912,6 @@ packages:
     resolution: {integrity: sha512-n02Vykv5uA3eHGM/Z2dQrcD56kL8TyDb2p1+0P83PClMnC/nc+anbQRhIOWnSq4Ke/KvDPrY3C9hDtC/A3eHnQ==}
     peerDependencies:
       acorn: ^8
-
-  acorn@8.15.0:
-    resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
-    engines: {node: '>=0.4.0'}
-    hasBin: true
 
   acorn@8.16.0:
     resolution: {integrity: sha512-UVJyE9MttOsBQIDKw1skb9nAwQuR5wuGD3+82K6JgJlm/Y+KI92oNsMNGZCYdDsVtRHSak0pcV5Dno5+4jh9sw==}
@@ -3088,11 +3083,6 @@ packages:
   secure-json-parse@4.1.0:
     resolution: {integrity: sha512-l4KnYfEyqYJxDwlNVyRfO2E4NTHfMKAWdUuA8J0yve2Dz/E/PdBepY03RvyJpssIpRFwJoCD55wA+mEDs6ByWA==}
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -3467,8 +3457,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.22.1:
-    resolution: {integrity: sha512-oyL6OPYme/CmiFvNuGzeoxCJ4nOrZE2O1FwM9MWM1AsGri6nLXB2pg+lNA8aLeXMSav0J6eIVS1j6vUPzUtK9g==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3792,7 +3782,7 @@ snapshots:
     dependencies:
       duplexify: 4.1.3
       fastify-plugin: 5.1.0
-      ws: 8.22.1
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -4834,7 +4824,7 @@ snapshots:
 
   '@protobufjs/utf8@1.1.0': {}
 
-  '@rocicorp/lock@2.0.1': {}
+  '@rocicorp/lock@2.0.2': {}
 
   '@rocicorp/logger@6.1.0': {}
 
@@ -4842,11 +4832,11 @@ snapshots:
     dependencies:
       prettier: 3.8.1
 
-  '@rocicorp/zero-sqlite3@1.1.7':
+  '@rocicorp/zero-sqlite3@1.2.0':
     dependencies:
       node-gyp-build: 4.8.4
 
-  '@rocicorp/zero@1.12.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))':
+  '@rocicorp/zero@1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))':
     dependencies:
       '@badrap/valita': 0.5.5
       '@databases/escape-identifier': 1.0.3
@@ -4866,9 +4856,9 @@ snapshots:
       '@opentelemetry/sdk-trace-node': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@postgresql-typed/oids': 0.2.0
-      '@rocicorp/lock': 2.0.1
+      '@rocicorp/lock': 2.0.2
       '@rocicorp/logger': 6.1.0
-      '@rocicorp/zero-sqlite3': 1.1.7
+      '@rocicorp/zero-sqlite3': 1.2.0
       '@standard-schema/spec': 1.1.0
       '@types/basic-auth': 1.1.8
       '@types/ws': 8.18.1
@@ -4895,7 +4885,7 @@ snapshots:
       semver: 7.8.6
       url-pattern: 1.0.3
       urlpattern-polyfill: 10.1.0
-      ws: 8.22.1
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@75lb/nature'
       - '@astrojs/compiler-rs'
@@ -5197,8 +5187,6 @@ snapshots:
   acorn-import-attributes@1.9.5(acorn@8.16.0):
     dependencies:
       acorn: 8.16.0
-
-  acorn@8.15.0: {}
 
   acorn@8.16.0: {}
 
@@ -5960,7 +5948,7 @@ snapshots:
 
   make-dir@4.0.0:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   math-intrinsics@1.1.0: {}
 
@@ -5978,7 +5966,7 @@ snapshots:
 
   mlly@1.8.0:
     dependencies:
-      acorn: 8.15.0
+      acorn: 8.16.0
       pathe: 2.0.3
       pkg-types: 1.3.1
       ufo: 1.6.1
@@ -6449,8 +6437,6 @@ snapshots:
 
   secure-json-parse@4.1.0: {}
 
-  semver@7.7.4: {}
-
   semver@7.8.6: {}
 
   seq-queue@0.0.5: {}
@@ -6757,7 +6743,7 @@ snapshots:
 
   ws@8.20.0: {}
 
-  ws@8.22.1: {}
+  ws@8.23.1: {}
 
   xtend@4.0.2: {}
 
